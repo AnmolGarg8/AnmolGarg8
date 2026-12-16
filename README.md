@@ -31,7 +31,7 @@ AI/ML &nbsp;·&nbsp; Autonomous Systems &nbsp;·&nbsp; Full-Stack
 3rd-year B.Tech AI & Data Science student at VIPS Delhi. This summer I interned as a Software Engineer at **7rd.ai** (June–August 2026), where I built the Windows ground-control application (Electron, React, TypeScript) for an autonomous drone defense platform and deployed an autonomous AI agent on production infrastructure, cutting manual operational work by 40%.
 
 I work across the stack that sits between a model and a shipped product: training and deploying ML systems, building the APIs and backends around them, and the interfaces people actually use. Outside coursework and the internship, I build independent projects end-to-end: IoT hardware, NLP pipelines, autonomous detection systems, MCP tooling, and full-stack applications.
-
+   
 ---
 
 ## Recognition
