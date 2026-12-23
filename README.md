@@ -1,109 +1,81 @@
-<div align="center">
+<h1 align="center">Anmol Garg</h1>
 
-# Anmol Garg
+<p align="center">
+  <strong>Software engineering · Applied AI · Embedded systems</strong><br>
+  B.Tech in AI &amp; Data Science · VIPS Delhi · Class of 2028 · GPA 8.67/10
+</p>
 
-AI/ML &nbsp;·&nbsp; Autonomous Systems &nbsp;·&nbsp; Full-Stack
+<p align="center">
+  <a href="https://www.linkedin.com/in/anmol-garg2005/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:anmolgarg1605@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/anmolgarg8/">LeetCode · 200+ solved</a> &nbsp;·&nbsp;
+  <a href="https://www.codechef.com/users/anmolgarg8">CodeChef</a>
+</p>
 
-<a href="https://www.linkedin.com/in/anmol-garg2005">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:anmolgarg1605@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/anmolgarg8">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=111111"/>
-</a>
-<a href="https://www.codechef.com/users/anmolgarg8">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white"/>
-</a>
-<a href="https://www.airavatxdr.in/">
-<img src="https://img.shields.io/badge/AIRAVAT_XDR-Live-111827?style=flat-square"/>
-</a>
+I build software that turns sensor data into decisions. My work ranges from drone ground control at **7rd.ai** to planning lunar rover routes for **NASA Space Apps**.
 
-<img src="https://komarev.com/ghpvc/?username=AnmolGarg8&style=flat-square&color=6366f1" alt="Profile views"/>
+**Based in Noida, India. Open to 2027 internships in software engineering and applied AI.** [Get in touch](mailto:anmolgarg1605@gmail.com)
 
-</div>
+## Experience
 
-<br>
+**Software Engineer Intern · 7rd.ai** &nbsp; | &nbsp; June – August 2026
 
-## About
+- Built a Windows ground control app in **Electron, React and TypeScript** and helped design a map that combines live video and telemetry from multiple drones.
+- Deployed an AI agent on a production server to automate operational tasks, reducing manual intervention by **40%**.
 
-3rd-year B.Tech AI & Data Science student at VIPS Delhi. This summer I interned as a Software Engineer at **7rd.ai** (June–August 2026), where I built the Windows ground-control application (Electron, React, TypeScript) for an autonomous drone defense platform and deployed an autonomous AI agent on production infrastructure, cutting manual operational work by 40%.
+## Selected projects
 
-I work across the stack that sits between a model and a shipped product: training and deploying ML systems, building the APIs and backends around them, and the interfaces people actually use. Outside coursework and the internship, I build independent projects end-to-end: IoT hardware, NLP pipelines, autonomous detection systems, MCP tooling, and full-stack applications.
-   
----
+### [LightPath](https://github.com/AnmolGarg8/LightPath) · Lunar route planning
+
+**How late can a rover leave before its route falls into shadow?** Our planner searches across position and time using A\*. It checks terrain slope, sunlight and visibility of Earth along the route. We tested departure windows against a brute-force search on synthetic terrain.
+
+[Python route planner](https://github.com/AnmolGarg8/LightPath/blob/main/pipeline/routing.py) · [Moving-shadow test](https://github.com/AnmolGarg8/LightPath/blob/main/tests/test_routing.py#L209)
+
+### [ZeroWaste Kitchen](https://github.com/AnmolGarg8/zerowaste-kitchen) · Pantry memory for a voice assistant
+
+For the Amazon Developer Hackathon, I built five MCP tools that track groceries, flag food nearing expiry and identify missing recipe ingredients. To stay within a **500 ms budget per call**, I kept model inference out of the request path. The demo simulates Alexa+, while the integration test times each tool over HTTP.
+
+[HTTP integration test](https://github.com/AnmolGarg8/zerowaste-kitchen/blob/main/tests/test_mcp_e2e.py) · Python · FastMCP · SQLite
+
+### [PulmoWarn](https://github.com/AnmolGarg8/Pulmowarn) · Embedded audio processing
+
+I built an ESP32 bench prototype to detect sustained sound patterns with an I²S microphone. In the browser lab, you can compare speech with a low-frequency sample and see when the detector triggers. The hardware measures sound only. The CO₂ readings are simulated.
+
+[Try the audio lab](https://pulmocare-flame.vercel.app/#lab) · [Compare alert timing](https://pulmocare-flame.vercel.app/#simulation) · C++ · ESP32 · Web Audio
+
+## More work
+
+| Project | What I built |
+| --- | --- |
+| [AIRAVAT XDR](https://github.com/AnmolGarg8/AirawatXdr) | On a team of four, I helped combine anomaly, phishing and IP risk signals into one [incident score](https://github.com/AnmolGarg8/AirawatXdr/blob/main/risk_engine.py). The prototype simulates response actions. |
+| [AiKOSH](https://github.com/AnmolGarg8/AiKOSH) | A voice inventory app that turns a spoken product description into a categorized catalog entry using React and FastAPI. |
+| **NoteNetra** | An ESP32 cash ledger that records transactions for small shops. I worked with shopkeepers to validate how those records could document cash flow. |
 
 ## Recognition
 
-- **India Innovates 2026** — National Finalist
-- **Samsung Solve for Tomorrow 2025** — Top 10 nationally, from 20,000+ competing teams
-- **Supernova Hackathon, GL Bajaj (2025)** — 1st Place
-- **Google Student Ambassador 2026** — 1 of ~50 selected nationally
+- **NASA Space Apps Challenge 2026** — Global Nominee with Team Unsolved Loop
+- **India Innovates 2026** — National Finalist with AIRAVAT XDR
+- **Google Student Ambassador 2026**
+- **[Samsung Solve for Tomorrow 2025](https://images.samsung.com/is/content/samsung/assets/in/solvefortomorrow/2025/solvefortomorrow-40_teams.pdf)** — National semifinalist with Team Killnoymous, one of 10 teams in the AI category and 40 across India
+- **Supernova Hackathon 2025, GL Bajaj** — First place
 
----
+<details>
+<summary><strong>Languages and tools</strong></summary>
 
-## Projects
+- **Languages** — Python, C++, TypeScript, JavaScript, Java, C, SQL
+- **Machine learning** — PyTorch, scikit-learn, TensorFlow, OpenCV, NumPy, pandas
+- **Applications** — FastAPI, React, Electron, Next.js, Flutter, FastMCP
+- **Systems and testing** — Linux, Docker, AWS EC2 and S3, ESP32, GitHub Actions, pytest
 
-### [AIRAVAT XDR](https://github.com/AnmolGarg8/AirawatXdr) — Autonomous AI Cyber Defense Platform
-National Finalist, India Innovates 2026. Built with a 4-member team. Combines Isolation Forest anomaly detection with an NLP phishing classifier into a single risk-scoring engine, feeding an automated response system (account lockdown, device isolation). Sub-2s response latency, under 5% false-positive rate. Backend in FastAPI, dashboard in React.
-`Python` `FastAPI` `React` `Scikit-learn` `NLP` — [Live demo](https://www.airavatxdr.in/)
+</details>
 
-### [ZeroWaste Kitchen](https://github.com/AnmolGarg8/zerowaste-kitchen) — Persistent Food Memory for Alexa+
-Built for the Amazon Developer Hackathon 2026. An open-source MCP server that gives Alexa+ persistent memory of household food (expiry tracking, shopping gaps, waste reports) through five stateless tools over Streamable HTTP, following MCP spec 2025-11-25. Designed around Alexa+'s 500 ms response limit by keeping LLM calls out of the request path. Verified with 15 automated tests, including an end-to-end test over real HTTP, plus a browser simulator that shows live JSON-RPC calls.
-`Python` `MCP (FastMCP)` `SQLite` `pytest`
+<details>
+<summary><strong>GitHub activity</strong></summary>
 
-### [SAMARTH-AI](https://github.com/AnmolGarg8/AiKOSH) — Government Taxonomy Classifier
-Full-stack NLP system that maps plain-language product descriptions to 500+ government taxonomy categories: 80% accuracy, 70% less manual classification effort, and processing time cut from 10+ minutes to under a second.
-`Python` `FastAPI` `React` `NLP`
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="950" alt="Three-dimensional chart of my GitHub contributions">
+  <br>
+  <img src="./profile/streak.svg" width="495" alt="My GitHub contribution streak">
+</p>
 
-### [NoteNetra](https://github.com/AnmolGarg8/Note) — Offline IoT Cash Tracking
-Top 10, Samsung Solve for Tomorrow 2025. ESP32-based system that digitizes informal shopkeeper cash transactions into structured, bank-ready credit data, built and validated with real shopkeepers, targeting 1,000+ daily transactions.
-`ESP32` `C++` `Python`
-
-Earlier: [PulmoWarn](https://github.com/AnmolGarg8/Pulmowarn) — dual-sensor (acoustic + CO₂) respiratory monitoring concept with a real-time Canvas API visualization.
-
----
-
-## Stack
-
-**Languages** — Python, Java, JavaScript, TypeScript, C++, C, SQL
-
-**AI / ML** — PyTorch, TensorFlow, scikit-learn, NLP, Pandas, NumPy, OpenCV
-
-**Full-Stack & Frameworks** — React, Next.js, FastAPI, Electron, Flutter, MCP (Model Context Protocol)
-
-**Systems & Cloud** — Linux, Git, Docker, AWS (S3, EC2), MySQL, Postman, pytest
-
-**Hardware / IoT** — ESP32, Embedded C/C++
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="950" alt="GitHub 3D Contribution Graph"/>
-
-<br><br>
-
-<img src="./profile/streak.svg" width="495" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
-
-## Currently
-
-Working on agent tooling with MCP, latency-bounded AI services, and the systems layer around production AI: Docker, AWS, Linux. Open to AI/ML and software engineering internship and research conversations.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/anmol-garg2005">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:anmolgarg1605@gmail.com">
-<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+</details>
