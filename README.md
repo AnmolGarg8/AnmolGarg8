@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Software engineering · Applied AI · Embedded systems</strong><br>
-  B.Tech in AI &amp; Data Science · VIPS Delhi · Class of 2028 · GPA 8.67/10
+  B.Tech in AI &amp; Data Science · VIPS Delhi · Class of 2028 · GPA 8.7/10
 </p>
 
 <p align="center">
